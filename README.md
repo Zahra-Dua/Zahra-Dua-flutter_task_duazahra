@@ -6,8 +6,8 @@ A Flutter eSIM bundle purchasing app built as part of a technical assessment. Al
 
 ## 📱 Screenshots
 
-| Home Screen | Bundles Selection Screen | Cart Screen |
-|---|---|---|
+| Home Screen | Switch Tabs Screen | Select Bumdles Screen | Cart Screen |
+|---|---|---|---|
 | ![ss1](https://github.com/Zahra-Dua/Zahra-Dua-flutter_task_duazahra/blob/d42fa13bc59d4383b8314e0347f1ddc549f38c02/WhatsApp%20Image%202026-02-25%20at%2012.24.20%20PM.jpeg?raw=true) | ![ss2](https://github.com/Zahra-Dua/Zahra-Dua-flutter_task_duazahra/blob/d42fa13bc59d4383b8314e0347f1ddc549f38c02/WhatsApp%20Image%202026-02-25%20at%2012.24.21%20PM.jpeg?raw=true) | ![ss3](https://github.com/Zahra-Dua/Zahra-Dua-flutter_task_duazahra/blob/d42fa13bc59d4383b8314e0347f1ddc549f38c02/WhatsApp%20Image%202026-02-25%20at%2012.24.21%20PM%20(1).jpeg?raw=true) | ![ss4](https://github.com/Zahra-Dua/Zahra-Dua-flutter_task_duazahra/blob/d42fa13bc59d4383b8314e0347f1ddc549f38c02/WhatsApp%20Image%202026-02-25%20at%2012.24.22%20PM.jpeg?raw=true) |
 
 ---
